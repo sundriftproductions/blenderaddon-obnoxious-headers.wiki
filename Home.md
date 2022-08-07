@@ -1,6 +1,6 @@
 # Introduction
 
-**obnoxious_headers** is a Blender add-on that makes it _extremely_ obvious if certain important, project-altering features are turned on or off.
+**Obnoxious Headers** is a Blender add-on that makes it _extremely_ obvious if certain important, project-altering features are turned on or off.
 
 * If the automatic keyframe feature is enabled, the header colors in Blender are turned an obnoxious color of red.
 * If X-Axis Mirror is on, Preserve Strands Length (when in Particle Edit mode) is off, or Preserve Root Position (when in Particle Edit mode) is off, an obnoxious text message will appear in the lower left hand corner of every 3D Viewport window.
